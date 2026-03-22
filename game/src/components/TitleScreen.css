@@ -1,0 +1,84 @@
+/* TitleScreen.css */
+.title-screen {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #1a1030 0%, #2a1040 40%, #1a0830 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.title-bg-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, rgba(255,100,150,0.15) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.title-content {
+  text-align: center;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.title-school-badge {
+  color: rgba(255,200,150,0.8);
+  font-size: 1rem;
+  letter-spacing: 0.3em;
+  border: 1px solid rgba(255,200,150,0.4);
+  padding: 4px 20px;
+  border-radius: 20px;
+}
+
+.title-main {
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 900;
+  color: #fff;
+  text-shadow: 0 0 40px rgba(255,100,150,0.8), 0 0 80px rgba(255,50,100,0.4);
+  margin: 0;
+  letter-spacing: 0.1em;
+}
+
+.title-sub {
+  font-size: clamp(1rem, 2vw, 1.4rem);
+  color: rgba(255,200,220,0.9);
+  letter-spacing: 0.2em;
+  margin: 0;
+}
+
+.title-decoration {
+  color: rgba(255,150,180,0.6);
+  font-size: 1.2rem;
+  letter-spacing: 0.5em;
+}
+
+.title-btn-start {
+  margin-top: 20px;
+  padding: 18px 60px;
+  font-size: 1.4rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #e91e63, #9c27b0);
+  border: none;
+  border-radius: 50px;
+  color: white;
+  cursor: pointer;
+  letter-spacing: 0.2em;
+  box-shadow: 0 0 30px rgba(233,30,99,0.5), 0 4px 20px rgba(0,0,0,0.4);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.title-btn-start:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 0 50px rgba(233,30,99,0.7), 0 8px 30px rgba(0,0,0,0.5);
+}
+
+.title-warning {
+  margin-top: 20px;
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.3);
+}
